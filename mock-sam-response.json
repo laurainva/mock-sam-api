@@ -1,0 +1,21 @@
+{
+  "api": "sam.gov/entity",
+  "date": "2025-11-18",
+  "entity": {
+    "uei": "ABC123XYZ789",
+    "name": "Example Government Contractor LLC",
+    "naics": [
+      { "code": "541512", "description": "Computer Systems Design Services" },
+      { "code": "541511", "description": "Custom Computer Programming Services" }
+    ],
+    "registrationStatus": "Active",
+    "expirationDate": "2026-11-18",
+    "cageCode": "1A2B3",
+    "address": {
+      "street": "123 Main St",
+      "city": "Manassas Park",
+      "state": "VA",
+      "zip": "20111"
+    }
+  }
+}
